@@ -27,16 +27,16 @@ tasks.withType<JavaCompile> {
 
 application {
     mainModule.set("com.example.quizlab")
-    mainClass.set("com.example.quizlab.HelloApplication")
+    mainClass.set("com.example.quizlab.QuizLabApplication")
 }
 
 javafx {
     version = "21.0.6"
-    modules = listOf("javafx.controls", "javafx.fxml")
+    modules = listOf("javafx.controls")
 }
 
 dependencies {
-    implementation("org.controlsfx:controlsfx:11.2.1")
+    implementation("org.mariadb.jdbc:mariadb-java-client:3.3.2")
     testImplementation("org.junit.jupiter:junit-jupiter-api:${junitVersion}")
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:${junitVersion}")
 }
