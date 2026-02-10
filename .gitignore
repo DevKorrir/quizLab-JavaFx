@@ -47,3 +47,31 @@ bin/
 
 ### Documentation for presentations only ###
 PRESENTATION_GUIDE.md
+
+### Logs and temporary files ###
+*.log
+*.tmp
+*.temp
+
+### Java compiled files ###
+*.class
+
+### Database files ###
+*.db
+*.sqlite
+*.h2.db
+
+### OS-specific (Windows) ###
+Thumbs.db
+desktop.ini
+
+### Additional IntelliJ IDEA workspace ###
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+
+### Maven (if applicable) ###
+target/
+dependency-reduced-pom.xml
