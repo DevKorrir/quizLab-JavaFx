@@ -28,7 +28,7 @@ public class HomeController {
         centerBox.setPadding(new Insets(50));
 
         // Title
-        Label titleLabel = new Label("Quiz Master");
+        Label titleLabel = new Label("QuizLab");
         titleLabel.setStyle("-fx-font-size: 48px; -fx-font-weight: bold; -fx-text-fill: white; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 2);");
 
         Label subtitleLabel = new Label("Test Your Knowledge!");
@@ -65,7 +65,7 @@ public class HomeController {
         Scene scene = new Scene(root, 900, 600);
         scene.getStylesheets().add(getClass().getResource("/com/example/quizlab/css/styles.css").toExternalForm());
 
-        stage.setTitle("Quiz Master");
+        stage.setTitle("QuizLab");
         stage.setScene(scene);
         stage.show();
     }

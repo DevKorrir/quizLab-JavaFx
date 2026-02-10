@@ -1,4 +1,4 @@
-# Quick Start Guide - Quiz Master Application
+# Quick Start Guide - QuizLab Application
 
 ## Running the Application
 
@@ -209,4 +209,4 @@ After getting comfortable with the basics:
 
 ---
 
-**Have fun with Quiz Master!**
+**Have fun with QuizLab!**

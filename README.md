@@ -1,4 +1,4 @@
-# Quiz Master - JavaFX Quiz Application
+# QuizLab - JavaFX Quiz Application
 
 A modern, feature-rich quiz application built with JavaFX that demonstrates CRUD operations with real-time database synchronization.
 

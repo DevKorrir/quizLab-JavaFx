@@ -1,8 +1,8 @@
-# Quiz Master - Project Summary
+# QuizLab - Project Summary
 
 ## Project Overview
 
-**Quiz Master** is a comprehensive JavaFX application that demonstrates full CRUD operations with real-time database synchronization. Built for your database course project, it features a modern, attractive UI with dual interfaces for students and administrators.
+**QuizLab** is a comprehensive JavaFX application that demonstrates full CRUD operations with real-time database synchronization. Built for your database course project, it features a modern, attractive UI with dual interfaces for students and administrators.
 
 ## Project Requirements Met
 
