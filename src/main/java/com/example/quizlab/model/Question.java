@@ -55,4 +55,17 @@ public class Question {
 
     public int getPoints() { return points; }
     public void setPoints(int points) { this.points = points; }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        Question question = (Question) o;
+        return id == question.id;
+    }
+
+    @Override
+    public int hashCode() {
+        return Integer.hashCode(id);
+    }
 }

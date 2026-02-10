@@ -595,9 +595,37 @@ public class AdminController {
     }
 
     private void loadQuizzes() {
+        // Capture current selections
+        Quiz currentQuiz = quizTable.getSelectionModel().getSelectedItem();
+        int selectedQuizId = (currentQuiz != null) ? currentQuiz.getId() : -1;
+
+        Question currentQuestion = questionTable.getSelectionModel().getSelectedItem();
+        int selectedQuestionId = (currentQuestion != null) ? currentQuestion.getId() : -1;
+
         try {
             quizzes = quizDAO.getAllQuizzes();
             quizTable.setItems(quizzes);
+
+            // Restore selection
+            if (selectedQuizId != -1) {
+                for (Quiz q : quizzes) {
+                    if (q.getId() == selectedQuizId) {
+                        quizTable.getSelectionModel().select(q);
+                        break;
+                    }
+                }
+
+                // Restore question selection if a quiz was selected and restored
+                // (Selecting the quiz triggers loadQuestions via listener synchronously)
+                if (selectedQuestionId != -1) {
+                    for (Question q : questionTable.getItems()) {
+                        if (q.getId() == selectedQuestionId) {
+                            questionTable.getSelectionModel().select(q);
+                            break;
+                        }
+                    }
+                }
+            }
         } catch (SQLException e) {
             showAlert("Error", "Failed to load quizzes: " + e.getMessage(), Alert.AlertType.ERROR);
         }
@@ -623,9 +651,6 @@ public class AdminController {
             public void run() {
                 Platform.runLater(() -> {
                     loadQuizzes();
-                    if (selectedQuiz != null) {
-                        loadQuestions();
-                    }
                 });
             }
         }, 5000, 5000); // Refresh every 5 seconds
